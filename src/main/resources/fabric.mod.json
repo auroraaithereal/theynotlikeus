@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "extremelyimportantgames",
+	"version": "${version}",
+	"name": "extremelyimportantgames",
+	"description": "\"This is an example description! Tell everyone what your mod is about!\"\n\"Gooning.\"",
+	"authors": [
+		"Aurora"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "umm",
+	"icon": "assets/extremelyimportantgames/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.aurora.extremelyimportantgames.Extremelyimportantgames"
+		],
+		"fabric-datagen": [
+			"net.aurora.extremelyimportantgames.ExtremelyimportantgamesDataGenerator"
+		],
+		"client": [
+			"net.aurora.extremelyimportantgames.ExtremelyimportantgamesClient"
+		]
+	},
+	"mixins": [
+		"extremelyimportantgames.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
